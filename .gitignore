@@ -57,3 +57,10 @@ desktop.ini
 # El prefijo **/ hace que la regla funcione en cualquier subcarpeta.
 **/.obsidian/workspace.json
 **/.obsidian/workspace-mobile.json
+
+
+# ============================
+# Claude Code / MCP local
+# ============================
+codigo/EmilyProyectE/.claude/settings.local.json
+codigo/EmilyProyectE/.mcp.json

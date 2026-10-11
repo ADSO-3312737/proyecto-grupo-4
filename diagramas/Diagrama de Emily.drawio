@@ -1,6 +1,6 @@
-<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36">
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
   <diagram name="Página-1" id="m2SK5GKwQEjjfqUfeW43">
-    <mxGraphModel dx="5127" dy="2885" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1147" dy="602" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -9,24 +9,22 @@
             <mxPoint x="260" y="180" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Inicio" vertex="1">
+        <mxCell id="cY6siY4CnmJocukneT-e-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="Inicio" vertex="1">
           <mxGeometry height="80" width="120" x="200" y="40" as="geometry" />
-        </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-4" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" target="cY6siY4CnmJocukneT-e-5">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="120" y="300" as="targetPoint" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="cY6siY4CnmJocukneT-e-6" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="cY6siY4CnmJocukneT-e-7">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="420" y="300" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="STATE_01.AWAKEN&lt;div&gt;Despierta a oscuras en el cuarto oculto. Encuentra y enciende la linterna&amp;nbsp;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="110" width="180" x="200" y="150" as="geometry" />
+        <mxCell id="FUsUoPojQtauOShcJZ-_-1" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="cY6siY4CnmJocukneT-e-5">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="Obtiene: Linterna&lt;div&gt;Bloqueo: Puerta con cerradura de 3 ruedas&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="270" x="-50" y="310" as="geometry" />
+        <mxCell id="cY6siY4CnmJocukneT-e-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#EFEFEF,#190033);strokeColor=light-dark(#1B1274, #ffffff);fontColor=#ffffff;gradientColor=none;" value="STATE_01. AWAKEN&lt;div&gt;&lt;br&gt;&lt;div&gt;Despierta a oscuras en el cuarto oculto. Encuentra y enciende la linterna&amp;nbsp;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;30-60 s&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="200" x="160" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="cY6siY4CnmJocukneT-e-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#190033;fontColor=#ffffff;strokeColor=light-dark(#EFEFEF,#FBFBFB);" value="Obtiene: Linterna&lt;div&gt;Bloqueo: Puerta con cerradura de 3 ruedas&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="270" x="-150" y="155" as="geometry" />
         </mxCell>
         <mxCell id="cY6siY4CnmJocukneT-e-8" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" target="cY6siY4CnmJocukneT-e-9">
           <mxGeometry relative="1" as="geometry">
@@ -38,11 +36,11 @@
             <mxPoint x="550" y="540" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="STATE_02&lt;div&gt;FIRST_PUZZLE&lt;/div&gt;&lt;div&gt;pizara de perimetros y nota de la puerta.&lt;/div&gt;&lt;div&gt;codigo ### la puerta se abre sola&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="160" x="330" y="330" as="geometry" />
+        <mxCell id="cY6siY4CnmJocukneT-e-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#190033;fontColor=#ffffff;strokeColor=light-dark(#EFEFEF,#FFFFFF);" value="STATE_02&lt;div&gt;FIRST_PUZZLE&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;pizara de perimetros y nota de la puerta.&lt;/div&gt;&lt;div&gt;codigo ### la puerta se abre sola&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;2-4 min&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="175" x="172.5" y="310" as="geometry" />
         </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="Desbloquea: la casa entera.&lt;div&gt;Guardado automatico 2 de 5&lt;/div&gt;" vertex="1">
-          <mxGeometry height="90" width="180" x="140" y="495" as="geometry" />
+        <mxCell id="cY6siY4CnmJocukneT-e-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#190033;fontColor=#ffffff;strokeColor=light-dark(#EFEFEF,#FFFFFF);" value="Desbloquea: la casa entera.&lt;div&gt;Guardado automatico 2 de 5&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="180" x="-70" y="335" as="geometry" />
         </mxCell>
         <mxCell id="cY6siY4CnmJocukneT-e-12" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" target="cY6siY4CnmJocukneT-e-13">
           <mxGeometry relative="1" as="geometry">
@@ -54,51 +52,26 @@
             <mxPoint x="575" y="720" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="STATE_03&lt;div&gt;EXPLORE_HOUSE&lt;/div&gt;&lt;div&gt;Cocina, pasillo, sala, baño y habitacion.&amp;nbsp;&lt;/div&gt;&lt;div&gt;Nomalia domesticas y documentos&amp;nbsp;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="140" width="170" x="490" y="510" as="geometry" />
+        <mxCell id="cY6siY4CnmJocukneT-e-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#190033;fontColor=#ffffff;strokeColor=light-dark(#EFEFEF,#FFFFFF);" value="STATE_03&lt;div&gt;EXPLORE_HOUSE&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Cocina, pasillo, sala, baño y habitacion.&amp;nbsp;&lt;/div&gt;&lt;div&gt;Nomalia domesticas y documentos&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="170" x="175" y="500" as="geometry" />
         </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-13" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="Obtiene: Fusible de 5 A&lt;div&gt;Aprende: Emily = registro E-204&lt;/div&gt;" vertex="1">
-          <mxGeometry height="70" width="210" x="240" y="630" as="geometry" />
+        <mxCell id="cY6siY4CnmJocukneT-e-13" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#190033;fontColor=#ffffff;strokeColor=light-dark(#EFEFEF,#FFFFFF);" value="Obtiene: Fusible de 5 A&lt;div&gt;Aprende: Emily = registro E-204&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="210" x="-85" y="535" as="geometry" />
         </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-19" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="cY6siY4CnmJocukneT-e-24">
+        <mxCell id="FUsUoPojQtauOShcJZ-_-2" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="cY6siY4CnmJocukneT-e-24">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="500" y="880" as="sourcePoint" />
-            <mxPoint x="480" y="910" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="460" y="690" />
+              <mxPoint x="460" y="690" />
+            </Array>
+            <mxPoint x="460" y="720" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-45" connectable="0" parent="cY6siY4CnmJocukneT-e-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Ruta prevista&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry relative="1" x="0.208" y="3" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
+        <mxCell id="cY6siY4CnmJocukneT-e-15" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFF33;fontColor=#ffffff;strokeColor=light-dark(#EFEFEF,#FFFFFF);" value="&lt;div&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;D1&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;¿Qué puzzle primero?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="400" y="510" as="geometry" />
         </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-21" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="cY6siY4CnmJocukneT-e-22">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="760" y="910" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-23" connectable="0" parent="cY6siY4CnmJocukneT-e-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Ruta alternativa" vertex="1">
-          <mxGeometry relative="1" x="-0.1594" y="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-15" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="Elige el orden" vertex="1">
-          <mxGeometry height="110" width="105" x="522.5" y="790" as="geometry" />
-        </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-29" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" target="cY6siY4CnmJocukneT-e-30">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="720" y="1200" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-31" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="cY6siY4CnmJocukneT-e-32">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="910" y="1160" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="STATE_05&lt;div&gt;LOGIC_PUZZLE&lt;/div&gt;&lt;div&gt;panel de conmutacion de la habitacion.&lt;/div&gt;&lt;div&gt;SERVICIO y PASILLO activos&lt;/div&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="700" y="960" as="geometry" />
-        </mxCell>
-        <mxCell id="cY6siY4CnmJocukneT-e-25" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cY6siY4CnmJocukneT-e-22">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="cY6siY4CnmJocukneT-e-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="STATE_05&lt;div&gt;LOGIC_PUZZLE&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Conexion de 4 circuitos SERVICIO y PASILLO activos&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;5-8 min&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="175" y="720" as="geometry" />
         </mxCell>
         <mxCell id="cY6siY4CnmJocukneT-e-26" edge="1" parent="1" source="cY6siY4CnmJocukneT-e-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" target="cY6siY4CnmJocukneT-e-27">
           <mxGeometry relative="1" as="geometry">
@@ -106,7 +79,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="cY6siY4CnmJocukneT-e-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="STATE_04&lt;div&gt;BATHROOM_PUZZLE&lt;/div&gt;&lt;div&gt;Espejo, tres frascos y albaran de la cocina.&lt;/div&gt;&lt;div&gt;Codigo: ###&lt;/div&gt;" vertex="1">
-          <mxGeometry height="105" width="140" x="410" y="985" as="geometry" />
+          <mxGeometry height="105" width="140" x="390" y="720" as="geometry" />
         </mxCell>
         <mxCell id="cY6siY4CnmJocukneT-e-27" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="Obtiene: Fusible de 16 A y la foto de S-118&lt;div&gt;Aprende: Emily no es la unica&lt;/div&gt;&lt;div&gt;Guardado automatico 3 de 5&lt;/div&gt;" vertex="1">
           <mxGeometry height="81" width="270" x="130" y="1109" as="geometry" />

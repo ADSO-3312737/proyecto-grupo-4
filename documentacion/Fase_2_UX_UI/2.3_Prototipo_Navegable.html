@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Emily: Project E — Prototipo navegable de interfaz</title>
+<title>Lower Rooms: Insomnia, prototipo navegable de la interfaz</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -124,8 +124,8 @@ ul.leg li{margin:3px 0}
 <body>
 <main class="page">
 <header>
-<h1>Emily: Project E — prototipo navegable de interfaz</h1>
-<p class="sub">Las once pantallas de los wireframes v1.0 con la paleta de los mockups v2.0, en un solo archivo. No es el juego: es la interfaz, con los cinco flujos de la Fase 2 funcionando. Usa el teclado como en el juego (E, F, Q, Esc y flechas) o haz clic.</p>
+<h1>Lower Rooms: Insomnia, prototipo navegable de la interfaz</h1>
+<p class="sub">Aquí junté en un solo archivo las once pantallas de los wireframes con los colores de los mockups. Esto no es el juego, es solo la interfaz, pero los cinco flujos de la fase 2 ya funcionan. Se puede usar con el teclado igual que en el juego (E, F, Q, Esc y las flechas) o haciendo clic.</p>
 </header>
 
 <div class="bar">
@@ -161,16 +161,23 @@ ul.leg li{margin:3px 0}
 <section>
 <h2>EmilySave.txt</h2>
 <pre id="save">(sin partida guardada)</pre>
-<p class="note">Lo que escribiría BP_ProgressManager.Guardar() en cada punto de guardado, con los códigos del Procedimiento de Almacenamiento. La línea EMILY.POS es un ejemplo fijo.</p>
+<p class="note">Esto es lo que escribiría BP_ProgressManager.Guardar() en cada punto de guardado, con los códigos del modelo de datos. La línea EMILY.POS es un ejemplo que no cambia.</p>
 </section>
 <section>
-<h2>Qué es prototipo y qué no</h2>
+<h2>Qué tiene este prototipo y qué no</h2>
 <ul class="leg">
-<li>Las zonas interactivas marcadas con línea discontinua azul no existen en el juego: el HUD real no resalta nada. Se pueden ocultar con la casilla.</li>
-<li>La escena de fondo son planos grises, como el blockout. No hay modelo, luz real ni sonido de juego, salvo pitidos de prueba.</li>
-<li>La sobrecarga, el parpadeo y la sacudida obedecen a las opciones de accesibilidad.</li>
-<li>El diálogo de cambio de resolución con cuenta atrás de 15 s no está implementado.</li>
-<li>Solo hay tres de los cinco puntos de guardado: despertar (1), puerta del cuarto abierta (2) y cerrojo retraído (5).</li>
+<li>Las zonas marcadas con línea azul punteada son solo una ayuda del prototipo; en el juego el HUD no resalta nada. Se pueden esconder con la casilla de arriba.</li>
+<li>El fondo son planos grises, como en el blockout. No hay modelos, ni luz real, ni sonido del juego; solo unos pitidos de prueba.</li>
+<li>La sobrecarga, el parpadeo y la sacudida respetan lo que se escoja en las opciones de accesibilidad.</li>
+<li>Todavía no hice la ventana de confirmación de 15 s al cambiar la resolución.</li>
+<li>Solo puse tres de los cinco puntos de guardado: al despertar (1), cuando se abre la puerta del cuarto (2) y cuando se recoge el cerrojo (5).</li>
+</ul>
+</section>
+<section>
+<h2>Registro de cambios</h2>
+<ul class="leg">
+<li>08/10/2026. El título pasa de «Emily: Project E» a «Lower Rooms: Insomnia». En el menú principal (WF-01) el título es «LOWER ROOMS» a 72 px y el subtítulo «INSOMNIA» a 32 px; con Inter el título mide 562 px y cabe antes del corte de la escena. Los créditos también llevan el título nuevo. Project E queda como nombre interno del proyecto y de los archivos.</li>
+<li>08/10/2026. El menú principal muestra el aviso de contenido con el recurso de ayuda, abajo a la izquierda (RF-27). El texto es una propuesta.</li>
 </ul>
 </section>
 </div>
@@ -319,9 +326,10 @@ function menuHTML(){
   return '<div class="opt '+(S.mi===i&&!dim?'f':'')+(dim?' dim':'')+'" data-menu="'+i+'" style="top:'+y+'px"><div class="dash"></div>'+t+'</div>';
  }).join('');
  return '<div class="scenebox" style="left:760px;top:0;width:1160px;height:1080px"><div class="in"><div class="hatch house"></div><div class="shape" style="left:180px;top:300px;width:340px;height:420px;background:#34373b"></div><div class="shape" style="left:620px;top:380px;width:300px;height:300px;background:#2d2f31"></div></div><div class="dark" style="background:rgba(0,0,0,.35)"></div></div>'+
- '<div class="abs" style="left:160px;top:303px;font-size:72px;line-height:1;font-weight:600;letter-spacing:.02em">EMILY</div>'+
- '<div class="abs sec" style="left:160px;top:405px;font-size:32px;line-height:1;letter-spacing:.42em">PROJECT E</div>'+
+ '<div class="abs" style="left:160px;top:303px;font-size:72px;line-height:1;font-weight:600;letter-spacing:.02em" id="ttl">LOWER ROOMS</div>'+
+ '<div class="abs sec" style="left:160px;top:405px;font-size:32px;line-height:1;letter-spacing:.42em" id="sub">INSOMNIA</div>'+
  '<div class="abs" style="left:160px;top:468px;width:240px;height:1.5px;background:#C8B88A"></div>'+items+
+ '<div class="abs t14 sec" style="left:96px;top:946px;width:600px;line-height:18px">Este juego trata temas de suicidio, experimentos con personas y horror corporal. Si necesitas hablar con alguien, en findahelpline.com está la línea de ayuda de tu país.</div>'+
  '<div class="abs t14 sec" style="left:96px;top:1005px">Prototipo de interfaz · demo v1.0</div>';
 }
 function loadingHTML(){
@@ -331,7 +339,7 @@ function loadingHTML(){
  '<div class="abs" style="left:1824px;top:966px;width:18px;height:18px;margin-left:-18px"><div class="spin"></div></div>';
 }
 function creditsHTML(){
- return '<div class="credits"><div class="t32" style="font-weight:600">EMILY: PROJECT E</div><div class="sec">Demo · prototipo de interfaz</div><div>&nbsp;</div><div class="sec">Créditos sin escribir</div><div class="sec">Es una lista y va al final (WF §9.2)</div></div><div class="abs t16 sec" style="right:96px;top:1000px"><span class="k">Esc</span>&nbsp; Volver</div>';
+ return '<div class="credits"><div class="t32" style="font-weight:600">LOWER ROOMS: INSOMNIA</div><div class="sec">Demo · prototipo de interfaz</div><div>&nbsp;</div><div class="sec">Créditos sin escribir</div><div class="sec">Es una lista y va al final (WF §9.2)</div></div><div class="abs t16 sec" style="right:96px;top:1000px"><span class="k">Esc</span>&nbsp; Volver</div>';
 }
 
 /* ---------- pausa, confirmación, documento ---------- */

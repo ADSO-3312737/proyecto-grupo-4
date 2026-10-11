@@ -1,5 +1,5 @@
 # proyecto-grupo-4
-# 🎮 Emily: Project E
+# 🎮 Lower Rooms: Insomnia
 
 📚 **Ficha:** ADSO 3312737  
 👨‍🏫 **Instructor:** Jose Rodrigo  
@@ -19,7 +19,7 @@
 
 # 🧾 Descripción
 
-**Emily: Project E** es una demo de videojuego de **terror psicológico en primera persona**, hecha en **Unreal Engine 5** con Blueprints. Se centra en la exploración, la narrativa ambiental y los puzzles educativos. **No tiene combate, armas, barra de salud ni temporizador:** la tensión sale de la atmósfera, el ritmo y lo que el jugador va descubriendo.
+**Lower Rooms: Insomnia** es una demo de videojuego de **terror psicológico en primera persona**, hecha en **Unreal Engine 5.8.3** con Blueprints. LOWER ROOMS es el nombre de la saga e INSOMNIA el de esta entrega. *Project E* queda como nombre interno: por eso la carpeta del proyecto y los archivos conservan ese nombre. Se centra en la exploración, la narrativa ambiental y los puzzles educativos. **No tiene combate, armas, barra de salud ni temporizador:** la tensión sale de la atmósfera, el ritmo y lo que el jugador va descubriendo.
 
 Emily despierta en un cuarto cerrado por fuera y no recuerda cómo llegó allí. No sabe que la vivienda está construida dentro de un complejo experimental subterráneo ni que ella es sujeto de un programa de investigación. Solo conserva su capacidad para razonar, y con ella tiene que salir.
 
@@ -50,7 +50,7 @@ También busca que los puzzles **enseñen**: se resuelven con **matemáticas y l
 
 | Herramienta | Uso en el proyecto |
 | --- | --- |
-| **Unreal Engine 5.8.1** | Motor del juego. Programación **solo con Blueprints, sin C++**. Nanite, Lumen, LOD, UMG (interfaz), plugin GameplayStateTree |
+| **Unreal Engine 5.8.3** | Motor del juego. Programación **solo con Blueprints, sin C++**. Nanite, Lumen, LOD, UMG (interfaz), plugin GameplayStateTree |
 | **Blender** | Modelado 3D, UVs, esculpido, rigging con Rigify y horneado de mapas |
 | **GIMP** | Edición de texturas, decals y texturas con texto |
 | **Audacity** | Edición y limpieza de audio (47 sonidos documentados) |
